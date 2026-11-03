@@ -129,7 +129,7 @@ def cabecalho(t):
     p.append(DISPLAY.path("Luis Felipe", x0 - 4, 158, 92, t["tinta"], espaco=-0.025))
     p.append(ITALICO.path("Dias Gomes", x0, 228, 64, t["roxo_txt"]))
 
-    frase = ("Sou Analista de Dados, graduando em Engenharia de Software e em Direito, "
+    frase = ("Sou Analista de Dados, graduando em Ciência da Computação e em Direito, "
              "e trabalho com Engenharia e Governança de Dados.")
     linhas = TEXTO.quebrar(frase, 17, 575)
     assert len(linhas) <= 2, linhas  # a terceira linha cairia em cima da linhagem
@@ -162,7 +162,7 @@ def cabecalho(t):
              "</g>"]
         return "".join(g)
 
-    p.append(cartao(636, 62, -4, t["cartao"], "BACHARELADO", "Eng. de Software",
+    p.append(cartao(636, 62, -4, t["cartao"], "BACHARELADO", "Ciência da Comp.",
                     "Estácio · 2025–2029", t["tinta"], t["suave"]))
     p.append(cartao(668, 200, 3, t["roxo"], "BACHARELADO", "Direito",
                     "Universo · 2022–2027", "#FFFFFF", "#E4DAF5"))
@@ -253,7 +253,7 @@ def stack(t):
 
 # ---------------------------------------------------------------- formação
 FORMACAO = [
-    ("Engenharia de Software", "Universidade Estácio de Sá", "2025–2029"),
+    ("Ciência da Computação", "Universidade Estácio de Sá", "2025–2029"),
     ("Direito", "Universidade Salgado de Oliveira", "2022–2027"),
     ("Gestão de Segurança Pública e Privada", "Faculdade Aliança de Itaberaí", "sequencial · 840 h"),
 ]
@@ -383,8 +383,8 @@ def arcadius(t):
 
 for nome_tema, t in TEMAS.items():
     t["nome"] = nome_tema
-    (SAIDA / f"header-{nome_tema}-2.svg").write_text(cabecalho(t))
+    (SAIDA / f"header-{nome_tema}-3.svg").write_text(cabecalho(t))
     (SAIDA / f"stack-{nome_tema}-compacta-4.svg").write_text(stack(t))
-    (SAIDA / f"formacao-{nome_tema}-3.svg").write_text(formacao(t))
+    (SAIDA / f"formacao-{nome_tema}-4.svg").write_text(formacao(t))
     (SAIDA / f"arcadius-{nome_tema}-barra.svg").write_text(arcadius(t))
 print("ok", len(list(SAIDA.glob("*.svg"))), "svgs")
