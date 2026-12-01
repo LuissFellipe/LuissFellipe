@@ -2,10 +2,17 @@
 
 ### Stack
 
-**Linguagens** &nbsp; Python · SQL · JavaScript · TypeScript · Ruby  
-**Dados** &nbsp; PostgreSQL · DuckDB · dbt · Apache Spark · Pandas · Jupyter · Grafana · Streamlit  
-**Orquestração** &nbsp; Apache Airflow · Docker · GitHub Actions · Git · Linux  
-**Governança** &nbsp; LGPD · minimização · retenção · controle de acesso · anonimização · arquitetura medalhão
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/stack-dark.svg">
+  <img src="profile/stack-light.svg" width="100%" alt="Stack — Linguagens: Python, SQL, JavaScript, TypeScript, Ruby, Rails. Dados: PostgreSQL, DuckDB, dbt, Apache Spark, Pandas, Jupyter, Grafana, Streamlit. Orquestração: Apache Airflow, Docker, GitHub Actions, Git, Linux. Governança: LGPD, minimização, retenção, controle de acesso, anonimização, arquitetura medalhão.">
+</picture>
+
+### Estatísticas
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-three-virid-64.vercel.app/api?username=LuissFellipe&show_icons=true&layout=compact&disable_animations=true&card_width=450&locale=pt-br&bg_color=0D1117&title_color=E6EDF3&text_color=E6EDF3&icon_color=8B949E&ring_color=E6EDF3&border_color=30363D"><img src="https://github-readme-stats-three-virid-64.vercel.app/api?username=LuissFellipe&show_icons=true&layout=compact&disable_animations=true&card_width=450&locale=pt-br&bg_color=FFFFFF&title_color=1F2328&text_color=1F2328&icon_color=59636E&ring_color=1F2328&border_color=D1D9E0" height="160" alt="Estatísticas do GitHub"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-three-virid-64.vercel.app/api/top-langs/?username=LuissFellipe&layout=compact&disable_animations=true&card_width=380&locale=pt-br&bg_color=0D1117&title_color=E6EDF3&text_color=E6EDF3&icon_color=8B949E&ring_color=E6EDF3&border_color=30363D"><img src="https://github-readme-stats-three-virid-64.vercel.app/api/top-langs/?username=LuissFellipe&layout=compact&disable_animations=true&card_width=380&locale=pt-br&bg_color=FFFFFF&title_color=1F2328&text_color=1F2328&icon_color=59636E&ring_color=1F2328&border_color=D1D9E0" height="160" alt="Linguagens mais usadas"></picture>
+</p>
 
 ### Formação
 
